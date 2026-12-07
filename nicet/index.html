@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#101016" />
+    <script>
+      (function () {
+        var theme = 'blue'
+        try {
+          var saved = localStorage.getItem('fas-l2-theme')
+          if (saved === 'green' || saved === 'blue') theme = saved
+        } catch (e) {}
+        document.documentElement.setAttribute('data-theme', theme)
+        var meta = document.querySelector('meta[name="theme-color"]')
+        if (meta) meta.setAttribute('content', theme === 'green' ? '#101614' : '#101016')
+      })()
+    </script>
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Level II" />
+    <meta
+      name="description"
+      content="Offline practice for the NICET Fire Alarm Systems Level II exam. NFPA 72 2022, NFPA 70 2020, and IBC 2021."
+    />
+    <link rel="icon" href="/Studio/nicet/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/Studio/nicet/icon-192.png" />
+    <title>FAS Level II</title>
+    <script type="module" crossorigin src="/Studio/nicet/assets/index-Ckh6SoSc.js"></script>
+    <link rel="stylesheet" crossorigin href="/Studio/nicet/assets/index-CQNBS5RT.css">
+  <link rel="manifest" href="/Studio/nicet/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
