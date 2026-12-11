@@ -29,3 +29,39 @@ services:
         sync: false
       - key: LIBRARY_ACCESS_KEY
         sync: false
+  - type: web
+    name: poe2-advisor
+    runtime: node
+    plan: free
+    branch: main
+    rootDir: poe2
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    buildFilter:
+      paths:
+        - poe2/**
+        - render.yaml
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_BASE_URL
+        sync: false
+      - key: LLM_MODEL
+        sync: false
+      - key: LLM_PROVIDER
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GGG_CLIENT_ID
+        sync: false
+      - key: GGG_CLIENT_SECRET
+        sync: false
+      - key: GGG_REDIRECT_URI
+        sync: false
+      - key: GGG_CONTACT
+        sync: false

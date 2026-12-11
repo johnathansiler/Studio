@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding2>
+	<Build level="88" className="Huntress" ascendClassName="Amazon" targetVersion="0_4" mainSocketGroup="1" viewMode="TREE" characterLevelAutoMode="false">
+		<PlayerStat stat="Life" value="2800"/>
+		<PlayerStat stat="EnergyShield" value="400"/>
+		<PlayerStat stat="Mana" value="650"/>
+		<PlayerStat stat="Spirit" value="100"/>
+		<PlayerStat stat="FireResist" value="75"/>
+		<PlayerStat stat="ColdResist" value="42"/>
+		<PlayerStat stat="LightningResist" value="80"/>
+		<PlayerStat stat="ChaosResist" value="-15"/>
+		<PlayerStat stat="Armour" value="200"/>
+		<PlayerStat stat="Evasion" value="9000"/>
+		<PlayerStat stat="TotalDPS" value="120000"/>
+	</Build>
+	<Items activeItemSet="1" useSecondWeaponSet="false">
+		<ItemSet useSecondWeaponSet="false" id="1">
+			<Slot name="Weapon 1" itemId="1"/>
+			<Slot name="Helmet" itemId="2"/>
+			<Slot name="Body Armour" itemId="3"/>
+			<Slot name="Gloves" itemId="4"/>
+			<Slot name="Amulet" itemId="5"/>
+			<Slot name="Ring 1" itemId="6"/>
+			<Slot name="Belt" itemId="7"/>
+			<Slot name="Flask 1" itemId="8"/>
+		</ItemSet>
+		<Item id="1">
+Rarity: RARE
+Storm Skewer
+Expert Spear
+Quality: 20
+Sockets: S S S S S
+Item Level: 82
+Implicits: 1
+Grants 3% of Damage as Extra Lightning Damage
++80% increased Physical Damage
+Adds 12 to 24 Lightning Damage
++18% increased Attack Speed
++35% to Lightning Resistance
+		</Item>
+		<Item id="2">
+Rarity: RARE
+Gale Crown
+Expert Hood
+Evasion: 420
+Quality: 20
+Item Level: 84
+Implicits: 0
++85 to maximum Life
++42% to Fire Resistance
++30% to Lightning Resistance
++24% increased Evasion Rating
+		</Item>
+		<Item id="3">
+Rarity: RARE
+Stormhide Coat
+Expert Leather Vest
+Evasion: 1800
+Quality: 20
+Item Level: 85
+Implicits: 0
++120 to maximum Life
++38% to Fire Resistance
++22% to Cold Resistance
++40% increased Evasion Rating
+		</Item>
+		<Item id="4">
+Rarity: RARE
+Quick Grips
+Expert Gloves
+Evasion: 220
+Item Level: 80
+Implicits: 1
++15% increased Attack Speed
++45 to maximum Life
++18% to Cold Resistance
+Adds 4 to 9 Lightning Damage to Attacks
+Corrupted
+		</Item>
+		<Item id="5">
+Rarity: RARE
+Thunder Locket
+Gold Amulet
+Item Level: 83
+Implicits: 1
++20 to Spirit
++30 to maximum Life
++12% to all Elemental Resistances
++8% increased Movement Speed
+		</Item>
+		<Item id="6">
+Rarity: RARE
+Spark Band
+Sapphire Ring
+Item Level: 81
+Implicits: 1
++25% to Cold Resistance
++40 to maximum Life
++22% to Lightning Resistance
++15% increased Cast Speed
+		</Item>
+		<Item id="7">
+Rarity: UNIQUE
+Demo Tether
+Heavy Belt
+Item Level: 86
+Implicits: 1
++30 to Strength
++50 to maximum Life
+Nearby allies have extra recovery
+		</Item>
+		<Item id="8">
+Rarity: MAGIC
+Bubbling Life Flask
+Quality: 20
+Item Level: 70
+Implicits: 0
+25% increased Recovery rate
+		</Item>
+	</Items>
+	<Skills activeSkillSet="1">
+		<SkillSet id="1">
+			<Skill enabled="true" slot="Weapon 1" mainActiveSkill="1">
+				<Gem nameSpec="Lightning Spear" skillId="LightningSpear" level="19" quality="20" enabled="true" count="1" gemId="Metadata/Items/Gems/SkillGemLightningSpear"/>
+				<Gem nameSpec="Primal Armament" skillId="SupportPrimalArmament" level="18" quality="10" enabled="true" count="1" gemId="Metadata/Items/Gems/SupportGemPrimalArmament"/>
+				<Gem nameSpec="Lightning Infusion" skillId="SupportLightningInfusion" level="18" quality="0" enabled="true" count="1" gemId="Metadata/Items/Gems/SupportGemLightningInfusion"/>
+			</Skill>
+			<Skill enabled="true" slot="Helmet" mainActiveSkill="1">
+				<Gem nameSpec="Herald of Thunder" skillId="HeraldOfThunder" level="16" quality="0" enabled="true" count="1" gemId="Metadata/Items/Gems/SkillGemHeraldOfThunder"/>
+			</Skill>
+		</SkillSet>
+	</Skills>
+	<Tree activeSpec="1">
+		<Spec title="Mapper" nodes="12345,23456,34567,45678" treeVersion="0_4" classId="6" ascendClassId="1">
+			<URL>https://pathofexile2.com/game/passive-skill-tree/AAAABwoAAAXO</URL>
+		</Spec>
+	</Tree>
+</PathOfBuilding2>
